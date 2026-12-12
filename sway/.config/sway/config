@@ -117,7 +117,6 @@ exec swayidle -w \
   timeout 600 'swaymsg "output * power off"' \
       resume 'swaymsg "output * power on"'
 
-exec workrave
 exec nextcloud
 
 include /etc/sway/config.d/*
