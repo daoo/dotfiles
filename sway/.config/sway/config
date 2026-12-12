@@ -80,7 +80,7 @@ bindsym $mod+return exec $term
 bindsym $mod+p exec $menu
 bindsym $mod+shift+s exec flameshot gui
 
-bindsym $mod+apostrophe \
+bindsym $mod+semicolon \
   exec notify-send --expire-time=5000 "Keymap" "Keymap changed to usswe" -h "string:image-path:${icon}"; \
   input type:keyboard xkb_layout usswe
 bindsym $mod+z \
