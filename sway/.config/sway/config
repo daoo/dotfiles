@@ -111,6 +111,7 @@ bindsym $mod+r mode "resize"
 
 bar swaybar_command waybar
 
+for_window [shell=".*"] inhibit_idle fullscreen
 exec swayidle -w \
   timeout 6000 'swaylock --daemonize' \
   timeout 600 'swaymsg "output * power off"' \
